@@ -1,0 +1,45 @@
+{
+  "negocio": {
+    "nombre": "Tu Negocio",
+    "horario": "Lunes a viernes de 9:00 a 18:00. Sábados de 9:00 a 13:00.",
+    "metodos_de_pago": ["Tarjeta (mediante el enlace de pago)", "Transferencia bancaria"]
+  },
+  "productos": [
+    {
+      "id": "basico",
+      "nombre": "Plan Básico",
+      "precio": 49,
+      "moneda": "USD",
+      "para_quien": "Personas que están empezando y quieren resultados sin complicaciones",
+      "beneficios": [
+        "Beneficio concreto 1",
+        "Beneficio concreto 2",
+        "Beneficio concreto 3"
+      ],
+      "link_pago": "https://tu-enlace-de-pago.com/basico"
+    },
+    {
+      "id": "premium",
+      "nombre": "Plan Premium",
+      "precio": 149,
+      "moneda": "USD",
+      "para_quien": "Quienes quieren acompañamiento personalizado y resultados más rápidos",
+      "beneficios": [
+        "Todo lo del Plan Básico",
+        "Beneficio exclusivo 1",
+        "Beneficio exclusivo 2"
+      ],
+      "link_pago": "https://tu-enlace-de-pago.com/premium"
+    }
+  ],
+  "preguntas_frecuentes": [
+    {
+      "pregunta": "¿Puedo cancelar si no me convence?",
+      "respuesta": "Sí, tienes 7 días para pedir el reembolso completo."
+    }
+  ],
+  "politicas": {
+    "descuentos": "No hay descuentos fuera de los precios listados. Si el cliente pide descuento, ofrécele el Plan Básico o escala a un humano.",
+    "reembolsos": "Reembolso completo dentro de 7 días. Cualquier caso fuera de plazo se escala a un humano."
+  }
+}

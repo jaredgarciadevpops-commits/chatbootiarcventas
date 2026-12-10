@@ -1,0 +1,7 @@
+flask
+gunicorn
+requests
+anthropic
+python-dotenv
+psycopg[binary]
+psycopg-pool
